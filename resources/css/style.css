@@ -1,0 +1,137 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bg-fluid {
+    background-color: #171d25 !important;
+}
+#small-nav-head li {
+    font-size: 0.7rem;
+}
+#small-nav-head button {
+    font-size: 0.9rem;
+}
+#btn-main-head {
+    font-size: 0.8rem !important;
+}
+body {
+    background: url("/public/colored_body_top.png") center top no-repeat #1b2838;
+}
+article > ul {
+    font-size: 0.7rem;
+}
+ul > p {
+    color: #4d687f !important;
+    font-size: 0.9rem;
+}
+#search-bar {
+    background: linear-gradient(
+        90deg,
+        rgba(62, 103, 150, 0.919) 11.38%,
+        rgba(58, 120, 177, 0.8) 25.23%,
+        rgb(15, 33, 110) 100%
+    );
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.4);
+}
+#list-search-bar > li > a {
+    font-size: 0.8rem;
+    font-weight: bolder;
+    text-shadow: 1px 1px 2px #000000aa;
+}
+input::placeholder {
+    font-style: italic;
+}
+input {
+    background-color: #316282 !important;
+}
+#first-carousel-image {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#carousel-backdrop {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.628);
+    z-index: 1;
+}
+#name-detail-game {
+    z-index: 2;
+    font-weight: 500;
+}
+.miniature-screenshots-games {
+    width: 100%;
+    display: flex;
+    position: absolute;
+    top: 20%;
+    z-index: 6;
+    gap: 5px;
+}
+#available-tag {
+    font-weight: 100;
+}
+.badge-available-tag {
+    background-color: #394148 !important;
+    font-weight: 400;
+}
+.carousel-control-next {
+    z-index: 10;
+    width: 50px !important;
+}
+.carousel-control-prev {
+    z-index: 10;
+    width: 50px !important;
+}
+.carousel-card {
+    height: 200px;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+.badge-card {
+    font-size: 1rem !important;
+    position: absolute;
+    bottom: 40px;
+    color: #2881a7 !important;
+    z-index: 7;
+}
+.backdrop-card {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: radial-gradient(115% 120% at 0% 0%, transparent, #2880a6);
+}
+.accordion-card {
+    width: 200px;
+    height: 100px;
+}
+.text-custom-accordion {
+    font-size: 0.8rem !important;
+    color: white;
+}
+.carousel-card-game {
+    height:100%;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+.badge-highlights-game{
+  color: #54a5d4;
+  background-color: #213B50;
+}
+.custom-text-highlights-game{
+  font-size: 0.8rem;
+}
+
